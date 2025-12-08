@@ -7,12 +7,11 @@
     <title>Momentom</title>
 </head>
 <body>
-    <div id="login-form">
-        <form>
-            <input type="text" placeholder="Please Your Name?" />
-            <button>Log In</button>
-        </form>
-    </div>
+    <form id="login-form">
+        <input required maxlength="15" type="text" placeholder="Please Your Name?" />
+        <button>Log In</button>
+    </form>
+    <h1 id="greeting" class="hidden"></h1>
     <script src="app.js"></script>
 </body>
 </html>
